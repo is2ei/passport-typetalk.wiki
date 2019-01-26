@@ -4,3 +4,4 @@
 |----------|------------|
 | [passport-google-oauth](http://www.passportjs.org/packages/passport-google-oauth/) | [jaredhanson/passport-google-oauth](https://github.com/jaredhanson/passport-google-oauth) | 
 | [passport-slack](http://www.passportjs.org/packages/passport-slack/) | [mjpearson/passport-slack](https://github.com/mjpearson/passport-slack) |
+| [Passport-Telegram](http://www.passportjs.org/packages/passport-telegram/) | [TelegramPassport/passport-js](https://github.com/TelegramPassport/passport-js) |
