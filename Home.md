@@ -13,3 +13,4 @@
 - [mocha](https://www.npmjs.com/package/mocha)
 - [jshint](https://www.npmjs.com/package/jshint)
 - [chai](https://www.npmjs.com/package/chai)
+- [chai-passport-strategy](https://www.npmjs.com/package/chai-passport-strategy)
