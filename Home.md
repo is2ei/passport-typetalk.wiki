@@ -14,3 +14,7 @@
 - [jshint](https://www.npmjs.com/package/jshint)
 - [chai](https://www.npmjs.com/package/chai)
 - [chai-passport-strategy](https://www.npmjs.com/package/chai-passport-strategy)
+
+---
+
+- [初めてのnpm パッケージ公開](https://qiita.com/TsutomuNakamura/items/f943e0490d509f128ae2)
