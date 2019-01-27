@@ -20,5 +20,6 @@
 
 - [nodejs/Release](https://github.com/nodejs/Release)
 - [Koa](https://koajs.com)
+- [alexmingoia/koa-router](https://github.com/alexmingoia/koa-router)
 - [koa v2 によるAPIアプリケーションの実装例](https://dev.classmethod.jp/server-side/koa-v2-sample/)
 - [初めてのnpm パッケージ公開](https://qiita.com/TsutomuNakamura/items/f943e0490d509f128ae2)
