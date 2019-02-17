@@ -1,6 +1,7 @@
 - [Passport.js](http://www.passportjs.org/)
 - [jaredhanson/passport](https://github.com/jaredhanson/passport)
 - [jaredhanson/passport-strategy](https://github.com/jaredhanson/passport-strategy)
+- [jaredhanson/passport-oauth2](https://github.com/jaredhanson/passport-oauth2)
 
 | Strategy | Repository |
 |----------|------------|
