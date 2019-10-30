@@ -18,5 +18,6 @@
 - [goldbergyoni/javascript-testing-best-practices](https://github.com/goldbergyoni/javascript-testing-best-practices)
 
 ---
+- [chaijs/chai](https://github.com/chaijs/chai)
 - [lo1tuma/eslint-plugin-mocha](https://github.com/lo1tuma/eslint-plugin-mocha)
 - [mochajs/mocha](https://github.com/mochajs/mocha)
