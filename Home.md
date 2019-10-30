@@ -21,5 +21,6 @@
 - [chaijs/chai](https://github.com/chaijs/chai)
 - [jaredhanson/chai-passport-strategy](https://github.com/jaredhanson/chai-passport-strategy)
 - [nickmerwin/node-coveralls](https://github.com/nickmerwin/node-coveralls)
+- [eslint/eslint](https://github.com/eslint/eslint)
 - [lo1tuma/eslint-plugin-mocha](https://github.com/lo1tuma/eslint-plugin-mocha)
 - [mochajs/mocha](https://github.com/mochajs/mocha)
