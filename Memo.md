@@ -11,7 +11,6 @@
 | [passport-github](http://www.passportjs.org/packages/passport-github/) | [jaredhanson/passport-github](https://github.com/jaredhanson/passport-github) |
 | [passport-auth0](http://www.passportjs.org/packages/passport-auth0/) | [auth0/passport-auth0](https://github.com/auth0/passport-auth0) |
 | [passport-slack](http://www.passportjs.org/packages/passport-slack/) | [mjpearson/passport-slack](https://github.com/mjpearson/passport-slack) |
-| [Passport-Telegram](http://www.passportjs.org/packages/passport-telegram/) | [TelegramPassport/passport-js](https://github.com/TelegramPassport/passport-js) |
 
 ---
 - [Passport - Qiita](https://qiita.com/tags/passport)
