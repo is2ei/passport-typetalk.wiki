@@ -15,6 +15,7 @@
 ---
 - [Passport - Qiita](https://qiita.com/tags/passport)
 - [goldbergyoni/javascript-testing-best-practices](https://github.com/goldbergyoni/javascript-testing-best-practices)
+- [npm-package.json | npm Documentation](https://docs.npmjs.com/files/package.json)
 
 ---
 - [chaijs/chai](https://github.com/chaijs/chai)
