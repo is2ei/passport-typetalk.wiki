@@ -17,6 +17,7 @@
 - [goldbergyoni/javascript-testing-best-practices](https://github.com/goldbergyoni/javascript-testing-best-practices)
 - [npm-package.json | npm Documentation](https://docs.npmjs.com/files/package.json)
 - [npm-scripts | npm Documentation](https://docs.npmjs.com/misc/scripts)
+- [npmrc | npm Documentation](https://docs.npmjs.com/files/npmrc.html)
 
 ---
 - [chaijs/chai](https://github.com/chaijs/chai)
