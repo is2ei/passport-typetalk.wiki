@@ -18,6 +18,7 @@
 - [npm-package.json | npm Documentation](https://docs.npmjs.com/files/package.json)
 - [npm-scripts | npm Documentation](https://docs.npmjs.com/misc/scripts)
 - [npmrc | npm Documentation](https://docs.npmjs.com/files/npmrc.html)
+- [npm-config | npm Documentation](https://docs.npmjs.com/cli/config)
 
 ---
 - [chaijs/chai](https://github.com/chaijs/chai)
