@@ -19,6 +19,7 @@
 - [npm-scripts | npm Documentation](https://docs.npmjs.com/misc/scripts)
 - [npmrc | npm Documentation](https://docs.npmjs.com/files/npmrc.html)
 - [npm-config | npm Documentation](https://docs.npmjs.com/cli/config)
+- [npm-version | npm Documentation](https://docs.npmjs.com/cli/version)
 
 ---
 - [chaijs/chai](https://github.com/chaijs/chai)
